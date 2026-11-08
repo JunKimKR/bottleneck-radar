@@ -110,3 +110,43 @@
   status: open
   result: ""
   resolved_in:
+- id: 12
+  issue: 3
+  made: 2026-11-08
+  claim: "코스피가 11월 30일 종가 기준 폭락 전날 수준(11월 5일 종가 약 5,384)을 되찾는다"
+  prob: 35
+  deadline: 2026-11-30
+  criteria: "한국거래소 11월 30일 코스피 종가 ≥ 5,383.80 (11월 6일 종가 5,059.69 + 하락폭 324.11)"
+  status: open
+  result: ""
+  resolved_in:
+- id: 13
+  issue: 3
+  made: 2026-11-08
+  claim: "11월 30일까지 미국과 이란 정부가 호르무즈 해협 재개방을 포함한 합의를 공식 발표한다"
+  prob: 25
+  deadline: 2026-11-30
+  criteria: "미국 정부와 이란 정부 양쪽의 공식 발표 또는 서명 보도(주요 언론 2곳 이상). '협상 진전'은 해당 안 됨"
+  status: open
+  result: ""
+  resolved_in:
+- id: 14
+  issue: 3
+  made: 2026-11-08
+  claim: "12월 31일까지 유럽 디스프로슘 산화물 가격이 kg당 2,000달러 아래로 내려간다 (9월 말 약 3,500달러)"
+  prob: 20
+  deadline: 2026-12-31
+  criteria: "벤치마크 미네랄 인텔리전스·패스트마켓·SMM 중 한 곳의 유럽(CIF 또는 로테르담) 디스프로슘 산화물 가격 보도"
+  status: open
+  result: ""
+  resolved_in:
+- id: 15
+  issue: 3
+  made: 2026-11-08
+  claim: "2028년 12월 31일까지 IEA가 발표하는 희토류 분리·정제 단계의 중국 비중이 80% 아래로 내려간다"
+  prob: 25
+  deadline: 2028-12-31
+  criteria: "IEA 'Global Critical Minerals Outlook' 최신판의 희토류 정제(refining) 단계 중국 점유율"
+  status: open
+  result: ""
+  resolved_in:

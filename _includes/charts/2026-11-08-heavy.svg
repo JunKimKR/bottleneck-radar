@@ -1,0 +1,27 @@
+<figure class="chart">
+<figcaption>같은 희토류, 다른 값: 중국 안 vs 유럽 (달러/kg)</figcaption>
+<svg viewBox="0 0 400 188" width="100%" role="img" aria-label="디스프로슘 산화물: 213 → 3,500; 테르븀 산화물: 950 → 6,745" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<text x="0" y="16" font-size="14" font-weight="700" fill="var(--ink)">디스프로슘 산화물</text>
+<g><title>디스프로슘 산화물 중국 안: 213 </title>
+<text x="0" y="40" font-size="13" fill="var(--muted)">중국 안</text>
+<rect x="60" y="28" width="14.8" height="18" rx="4" fill="var(--muted)"/>
+<text x="82.8" y="42" font-size="14" font-weight="700" fill="var(--ink)">213</text>
+</g>
+<g><title>디스프로슘 산화물 유럽: 3,500 </title>
+<text x="0" y="70" font-size="13" fill="var(--muted)">유럽</text>
+<rect x="60" y="58" width="244.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="312.0" y="72" font-size="14" font-weight="700" fill="var(--ink)">3,500</text>
+</g>
+<text x="0" y="108" font-size="14" font-weight="700" fill="var(--ink)">테르븀 산화물</text>
+<g><title>테르븀 산화물 중국 안: 950 </title>
+<text x="0" y="132" font-size="13" fill="var(--muted)">중국 안</text>
+<rect x="60" y="120" width="34.4" height="18" rx="4" fill="var(--muted)"/>
+<text x="102.4" y="134" font-size="14" font-weight="700" fill="var(--ink)">950</text>
+</g>
+<g><title>테르븀 산화물 유럽: 6,745 </title>
+<text x="0" y="162" font-size="13" fill="var(--muted)">유럽</text>
+<rect x="60" y="150" width="244.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="312.0" y="164" font-size="14" font-weight="700" fill="var(--ink)">6,745</text>
+</g>
+</svg>
+</figure>

@@ -1,0 +1,31 @@
+<figure class="chart">
+<figcaption>AI주 폭락: 하루 등락률 (미국 11/5, 코스피 11/6)</figcaption>
+<svg viewBox="0 0 400 214" width="100%" role="img" aria-label="나스닥 -5.52%, S&amp;P 500 -4.36%, 다우 -3.44%, 미국 반도체지수 (약) -12.00%, 코스피 -6.02%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="210" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>나스닥 -5.52%</title>
+<text x="0" y="31.0" font-size="15" font-weight="600" fill="var(--ink)">나스닥</text>
+<rect x="209.2" y="16.0" width="36.8" height="20" rx="4" fill="var(--down)"/>
+<text x="201.2" y="31.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-5.52%</text>
+</g>
+<g><title>S&amp;P 500 -4.36%</title>
+<text x="0" y="71.0" font-size="15" font-weight="600" fill="var(--ink)">S&amp;P 500</text>
+<rect x="216.9" y="56.0" width="29.1" height="20" rx="4" fill="var(--down)"/>
+<text x="208.9" y="71.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-4.36%</text>
+</g>
+<g><title>다우 -3.44%</title>
+<text x="0" y="111.0" font-size="15" font-weight="600" fill="var(--ink)">다우</text>
+<rect x="223.1" y="96.0" width="22.9" height="20" rx="4" fill="var(--down)"/>
+<text x="215.1" y="111.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-3.44%</text>
+</g>
+<g><title>미국 반도체지수 (약) -12.00%</title>
+<text x="0" y="151.0" font-size="15" font-weight="600" fill="var(--ink)">미국 반도체지수 (약)</text>
+<rect x="166.0" y="136.0" width="80.0" height="20" rx="4" fill="var(--down)"/>
+<text x="158.0" y="151.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-12.00%</text>
+</g>
+<g><title>코스피 -6.02%</title>
+<text x="0" y="191.0" font-size="15" font-weight="600" fill="var(--ink)">코스피</text>
+<rect x="205.9" y="176.0" width="40.1" height="20" rx="4" fill="var(--down)"/>
+<text x="197.9" y="191.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-6.02%</text>
+</g>
+</svg>
+</figure>

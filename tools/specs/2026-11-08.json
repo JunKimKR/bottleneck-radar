@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-08",
+  "charts": [
+    {"name": "thermo", "type": "heat", "title": "병목 온도계: 어디가 얼마나 막혀 있나 (1 여유 ~ 5 심각, 편집자 판단)",
+     "cols": ["지금", "1년 뒤", "5년 뒤"],
+     "rows": [
+       {"label": "원유·LNG 운송", "values": [5, 3, 2]},
+       {"label": "HBM 메모리", "values": [5, 5, 4]},
+       {"label": "범용 D램 (PC·폰)", "values": [4, 4, 2]},
+       {"label": "AI칩 패키징", "values": [5, 4, 2]},
+       {"label": "전력 기기", "values": [5, 5, 4]},
+       {"label": "조선 도크", "values": [4, 4, 3]},
+       {"label": "희토류 자석", "values": [4, 4, 3]},
+       {"label": "구리", "values": [3, 3, 4]},
+       {"label": "로봇 감속기", "values": [2, 3, 4]}
+     ]},
+    {"name": "crash", "type": "bars", "title": "AI주 폭락: 하루 등락률 (미국 11/5, 코스피 11/6)", "unit": "%",
+     "items": [
+       {"label": "나스닥", "value": -5.52},
+       {"label": "S&P 500", "value": -4.36},
+       {"label": "다우", "value": -3.44},
+       {"label": "미국 반도체지수 (약)", "value": -12},
+       {"label": "코스피", "value": -6.02}
+     ]},
+    {"name": "share", "type": "hbars", "title": "희토류 단계별 중국 비중 (IEA, %)", "unit": "%",
+     "items": [
+       {"label": "캐기 (자석용 희토류)", "value": 60, "note": "2024년"},
+       {"label": "분리·정제", "value": 90, "note": "90% 이상"},
+       {"label": "자석 만들기", "value": 94, "note": "2024년"}
+     ]},
+    {"name": "funnel", "type": "hbars", "title": "중국 밖에서 2035년까지 계획된 능력 (천 톤, IEA)", "unit": "천 톤",
+     "items": [
+       {"label": "광산", "value": 50, "note": "약 5만 톤"},
+       {"label": "분리·정제", "value": 40, "note": "4만 톤 미만"},
+       {"label": "금속·합금·자석", "value": 18, "note": "약 1.8만 톤"}
+     ]},
+    {"name": "heavy", "type": "compare", "title": "같은 희토류, 다른 값: 중국 안 vs 유럽 (달러/kg)",
+     "items": [
+       {"label": "디스프로슘 산화물", "before": 213, "after": 3500, "before_label": "중국 안", "after_label": "유럽"},
+       {"label": "테르븀 산화물", "before": 950, "after": 6745, "before_label": "중국 안", "after_label": "유럽"}
+     ]}
+  ]
+}
