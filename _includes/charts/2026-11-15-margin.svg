@@ -1,0 +1,20 @@
+<figure class="chart">
+<figcaption>조선 3사 3분기 영업이익률 (%)</figcaption>
+<svg viewBox="0 0 400 158" width="100%" role="img" aria-label="HD한국조선해양 17.5%, 한화오션 14.2%, 삼성중공업 10.7%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>HD한국조선해양 17.5 %</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">HD한국조선해양 · 영업이익 1조 4,472억</text>
+<rect x="0" y="27" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="41" font-size="14" font-weight="700" fill="var(--ink)">17.5%</text>
+</g>
+<g><title>한화오션 14.2 %</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">한화오션 · 4,857억</text>
+<rect x="0" y="77" width="267.8" height="18" rx="4" fill="var(--accent)"/>
+<text x="275.8" y="91" font-size="14" font-weight="700" fill="var(--ink)">14.2%</text>
+</g>
+<g><title>삼성중공업 10.7 %</title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">삼성중공업 · 3,384억</text>
+<rect x="0" y="127" width="201.8" height="18" rx="4" fill="var(--accent)"/>
+<text x="209.8" y="141" font-size="14" font-weight="700" fill="var(--ink)">10.7%</text>
+</g>
+</svg>
+</figure>

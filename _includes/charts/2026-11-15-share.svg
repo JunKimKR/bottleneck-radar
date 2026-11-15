@@ -1,0 +1,25 @@
+<figure class="chart">
+<figcaption>세계 선박 수주·수주잔량 점유율 (클락슨, 10월 말, %)</figcaption>
+<svg viewBox="0 0 400 208" width="100%" role="img" aria-label="1~10월 수주: 중국 77%, 1~10월 수주: 한국 15%, 수주잔량: 중국 68%, 수주잔량: 한국 17%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>1~10월 수주: 중국 77 %</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">1~10월 수주: 중국</text>
+<rect x="0" y="27" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="41" font-size="14" font-weight="700" fill="var(--ink)">77%</text>
+</g>
+<g><title>1~10월 수주: 한국 15 %</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">1~10월 수주: 한국</text>
+<rect x="0" y="77" width="64.3" height="18" rx="4" fill="var(--accent)"/>
+<text x="72.3" y="91" font-size="14" font-weight="700" fill="var(--ink)">15%</text>
+</g>
+<g><title>수주잔량: 중국 68 %</title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">수주잔량: 중국</text>
+<rect x="0" y="127" width="291.4" height="18" rx="4" fill="var(--accent)"/>
+<text x="299.4" y="141" font-size="14" font-weight="700" fill="var(--ink)">68%</text>
+</g>
+<g><title>수주잔량: 한국 17 %</title>
+<text x="0" y="169" font-size="14" font-weight="600" fill="var(--ink)">수주잔량: 한국</text>
+<rect x="0" y="177" width="72.9" height="18" rx="4" fill="var(--accent)"/>
+<text x="80.9" y="191" font-size="14" font-weight="700" fill="var(--ink)">17%</text>
+</g>
+</svg>
+</figure>

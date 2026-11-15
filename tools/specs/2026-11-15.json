@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-15",
+  "charts": [
+    {"name": "thermo", "type": "heat", "title": "병목 온도계: 어디가 얼마나 막혀 있나 (1 여유 ~ 5 심각, 편집자 판단)",
+     "cols": ["지금", "1년 뒤", "5년 뒤"],
+     "rows": [
+       {"label": "원유·LNG 운송", "values": [5, 3, 2]},
+       {"label": "HBM 메모리", "values": [5, 5, 4]},
+       {"label": "범용 D램 (PC·폰)", "values": [4, 4, 2]},
+       {"label": "AI칩 패키징", "values": [5, 4, 2]},
+       {"label": "전력 기기", "values": [5, 5, 4]},
+       {"label": "조선 도크", "values": [4, 4, 3]},
+       {"label": "조선 숙련 인력", "values": [4, 4, 4]},
+       {"label": "희토류 자석", "values": [4, 4, 3]},
+       {"label": "구리", "values": [3, 3, 4]},
+       {"label": "로봇 감속기", "values": [2, 3, 4]}
+     ]},
+    {"name": "share", "type": "hbars", "title": "세계 선박 수주·수주잔량 점유율 (클락슨, 10월 말, %)", "unit": "%",
+     "items": [
+       {"label": "1~10월 수주: 중국", "value": 77},
+       {"label": "1~10월 수주: 한국", "value": 15},
+       {"label": "수주잔량: 중국", "value": 68},
+       {"label": "수주잔량: 한국", "value": 17}
+     ]},
+    {"name": "orderbook", "type": "hbars", "title": "수주잔량 ÷ 지금 떠 있는 배 (클락슨, %)", "unit": "%",
+     "items": [
+       {"label": "2008년 정점", "value": 55, "note": "그 뒤 조선 불황"},
+       {"label": "2020년", "value": 10},
+       {"label": "2026년", "value": 21}
+     ]},
+    {"name": "margin", "type": "hbars", "title": "조선 3사 3분기 영업이익률 (%)", "unit": "%",
+     "items": [
+       {"label": "HD한국조선해양", "value": 17.5, "note": "영업이익 1조 4,472억"},
+       {"label": "한화오션", "value": 14.2, "note": "4,857억"},
+       {"label": "삼성중공업", "value": 10.7, "note": "3,384억"}
+     ]}
+  ]
+}

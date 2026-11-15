@@ -1,0 +1,20 @@
+<figure class="chart">
+<figcaption>수주잔량 ÷ 지금 떠 있는 배 (클락슨, %)</figcaption>
+<svg viewBox="0 0 400 158" width="100%" role="img" aria-label="2008년 정점 55%, 2020년 10%, 2026년 21%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>2008년 정점 55 %</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">2008년 정점 · 그 뒤 조선 불황</text>
+<rect x="0" y="27" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="41" font-size="14" font-weight="700" fill="var(--ink)">55%</text>
+</g>
+<g><title>2020년 10 %</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">2020년</text>
+<rect x="0" y="77" width="60.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="68.0" y="91" font-size="14" font-weight="700" fill="var(--ink)">10%</text>
+</g>
+<g><title>2026년 21 %</title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">2026년</text>
+<rect x="0" y="127" width="126.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="134.0" y="141" font-size="14" font-weight="700" fill="var(--ink)">21%</text>
+</g>
+</svg>
+</figure>

@@ -17,9 +17,9 @@
   prob: 70
   deadline: 2026-11-15
   criteria: "중국 상무부(MOFCOM) 공식 공고. 11월 15일까지 아무 발표 없이 통제가 다시 시행되면 빗나감"
-  status: open
-  result: ""
-  resolved_in:
+  status: hit
+  result: "11월 9일 중국 상무부·해관총서 공고로 2025년 10월 통제 6건의 유예를 11월 11일~2027년 1월 10일로 연장. 단 2025년 4월 중희토류 허가제는 그대로. 출처: 벤치마크 미네랄 인텔리전스, SMM, TechTimes"
+  resolved_in: 4
 - id: 3
   issue: 1
   made: 2026-10-24
@@ -147,6 +147,56 @@
   prob: 25
   deadline: 2028-12-31
   criteria: "IEA 'Global Critical Minerals Outlook' 최신판의 희토류 정제(refining) 단계 중국 점유율"
+  status: open
+  result: ""
+  resolved_in:
+- id: 16
+  issue: 4
+  made: 2026-11-15
+  claim: "엔비디아가 12월 15일까지 임시가 아닌 정식 CEO를 발표한다"
+  prob: 20
+  deadline: 2026-12-15
+  criteria: "엔비디아 공식 발표 또는 SEC 8-K 공시"
+  status: open
+  result: ""
+  resolved_in:
+- id: 17
+  issue: 4
+  made: 2026-11-15
+  claim: "중국이 11월 27일 끝나는 갈륨·게르마늄·안티몬 대미 수출금지 유예를 연장한다고 11월 30일까지 발표한다"
+  prob: 75
+  deadline: 2026-11-30
+  criteria: "중국 상무부(MOFCOM) 공식 공고. 11월 30일까지 발표가 없으면 빗나감"
+  status: open
+  result: ""
+  resolved_in:
+- id: 18
+  issue: 4
+  made: 2026-11-15
+  claim: "브렌트유가 12월 31일 종가 기준 배럴당 90달러 아래다 (11월 13일 약 96달러)"
+  prob: 35
+  deadline: 2026-12-31
+  criteria: "12월 31일 브렌트유 근월물 종가 (주요 시세 사이트 2곳 이상)"
+  status: open
+  result: ""
+  resolved_in:
+- id: 19
+  issue: 4
+  made: 2026-11-15
+  claim: "클락슨리서치 집계 2026년 연간(1~12월) 한국 선박 수주 점유율이 15% 이상이다 (1~10월 15%)"
+  prob: 65
+  deadline: 2027-01-31
+  criteria: "클락슨리서치 연간 집계를 인용한 국내 주요 언론 보도 (CGT 기준)"
+  status: open
+  result: ""
+  resolved_in:
+- id: 20
+  issue: 4
+  made: 2026-11-15
+  claim: "클락슨리서치 집계 2027년 연간 한국 선박 수주 점유율이 20% 이상이다"
+  prob: 25
+  deadline: 2028-01-31
+  criteria: "클락슨리서치 2027년 연간 집계를 인용한 국내 주요 언론 보도 (CGT 기준)"
   status: open
   result: ""
   resolved_in:
