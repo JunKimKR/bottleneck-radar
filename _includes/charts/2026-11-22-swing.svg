@@ -1,0 +1,26 @@
+<figure class="chart">
+<figcaption>실적 다음 날 반등, 그리고 다시 급락 (하루 등락률)</figcaption>
+<svg viewBox="0 0 400 174" width="100%" role="img" aria-label="코스피 11/18 +1.99%, 코스피 11/20 -5.21%, 나스닥 11/20 (미국) -5.30%, 엔비디아 11/20 (미국) -14.01%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="170" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>코스피 11/18 +1.99%</title>
+<text x="0" y="31.0" font-size="15" font-weight="600" fill="var(--ink)">코스피 11/18</text>
+<rect x="246.0" y="16.0" width="11.4" height="20" rx="4" fill="var(--up)"/>
+<text x="265.4" y="31.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+1.99%</text>
+</g>
+<g><title>코스피 11/20 -5.21%</title>
+<text x="0" y="71.0" font-size="15" font-weight="600" fill="var(--ink)">코스피 11/20</text>
+<rect x="216.2" y="56.0" width="29.8" height="20" rx="4" fill="var(--down)"/>
+<text x="208.2" y="71.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-5.21%</text>
+</g>
+<g><title>나스닥 11/20 (미국) -5.30%</title>
+<text x="0" y="111.0" font-size="15" font-weight="600" fill="var(--ink)">나스닥 11/20 (미국)</text>
+<rect x="215.7" y="96.0" width="30.3" height="20" rx="4" fill="var(--down)"/>
+<text x="207.7" y="111.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-5.30%</text>
+</g>
+<g><title>엔비디아 11/20 (미국) -14.01%</title>
+<text x="0" y="151.0" font-size="15" font-weight="600" fill="var(--ink)">엔비디아 11/20 (미국)</text>
+<rect x="166.0" y="136.0" width="80.0" height="20" rx="4" fill="var(--down)"/>
+<text x="158.0" y="151.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-14.01%</text>
+</g>
+</svg>
+</figure>

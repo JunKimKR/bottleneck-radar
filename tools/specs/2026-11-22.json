@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-22",
+  "charts": [
+    {"name": "thermo", "type": "heat", "title": "병목 온도계: 어디가 얼마나 막혀 있나 (1 여유 ~ 5 심각, 편집자 판단)",
+     "cols": ["지금", "1년 뒤", "5년 뒤"],
+     "rows": [
+       {"label": "원유·LNG 운송", "values": [5, 3, 2]},
+       {"label": "HBM 메모리", "values": [5, 5, 4]},
+       {"label": "범용 D램 (PC·폰)", "values": [4, 4, 2]},
+       {"label": "AI칩 패키징", "values": [5, 4, 2]},
+       {"label": "전력 기기", "values": [5, 5, 4]},
+       {"label": "조선 (도크·숙련 인력)", "values": [4, 4, 4]},
+       {"label": "탄약 화약·추진제", "values": [4, 4, 3]},
+       {"label": "희토류 자석", "values": [4, 4, 3]},
+       {"label": "구리", "values": [3, 3, 4]},
+       {"label": "로봇 감속기", "values": [2, 3, 4]}
+     ]},
+    {"name": "swing", "type": "bars", "title": "실적 다음 날 반등, 그리고 다시 급락 (하루 등락률)", "unit": "%",
+     "items": [
+       {"label": "코스피 11/18", "value": 1.99},
+       {"label": "코스피 11/20", "value": -5.21},
+       {"label": "나스닥 11/20 (미국)", "value": -5.3},
+       {"label": "엔비디아 11/20 (미국)", "value": -14.01}
+     ]},
+    {"name": "kdefense", "type": "hbars", "title": "K-방산 수출 수주액 (억 달러)", "unit": "",
+     "items": [
+       {"label": "2024년", "value": 95},
+       {"label": "2025년", "value": 154},
+       {"label": "2026년 (10월 말까지)", "value": 100, "note": "100억 달러 미만"}
+     ]},
+    {"name": "backlog", "type": "compare", "title": "방산 3사 방산 부문 수주잔고 (조 원)",
+     "items": [
+       {"label": "한화에어로·KAI·현대로템 합계", "before": 73.9, "after": 70.8, "before_label": "6월 말", "after_label": "9월 말"}
+     ]}
+  ]
+}

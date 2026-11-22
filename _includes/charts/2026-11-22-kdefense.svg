@@ -1,0 +1,20 @@
+<figure class="chart">
+<figcaption>K-방산 수출 수주액 (억 달러)</figcaption>
+<svg viewBox="0 0 400 158" width="100%" role="img" aria-label="2024년 95, 2025년 154, 2026년 (10월 말까지) 100" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>2024년 95 </title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">2024년</text>
+<rect x="0" y="27" width="203.6" height="18" rx="4" fill="var(--accent)"/>
+<text x="211.6" y="41" font-size="14" font-weight="700" fill="var(--ink)">95</text>
+</g>
+<g><title>2025년 154 </title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">2025년</text>
+<rect x="0" y="77" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="91" font-size="14" font-weight="700" fill="var(--ink)">154</text>
+</g>
+<g><title>2026년 (10월 말까지) 100 </title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">2026년 (10월 말까지) · 100억 달러 미만</text>
+<rect x="0" y="127" width="214.3" height="18" rx="4" fill="var(--accent)"/>
+<text x="222.3" y="141" font-size="14" font-weight="700" fill="var(--ink)">100</text>
+</g>
+</svg>
+</figure>

@@ -1,0 +1,16 @@
+<figure class="chart">
+<figcaption>방산 3사 방산 부문 수주잔고 (조 원)</figcaption>
+<svg viewBox="0 0 400 96" width="100%" role="img" aria-label="한화에어로·KAI·현대로템 합계: 73.9 → 70.8" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<text x="0" y="16" font-size="14" font-weight="700" fill="var(--ink)">한화에어로·KAI·현대로템 합계</text>
+<g><title>한화에어로·KAI·현대로템 합계 6월 말: 73.9 </title>
+<text x="0" y="40" font-size="13" fill="var(--muted)">6월 말</text>
+<rect x="60" y="28" width="244.0" height="18" rx="4" fill="var(--muted)"/>
+<text x="312.0" y="42" font-size="14" font-weight="700" fill="var(--ink)">73.9</text>
+</g>
+<g><title>한화에어로·KAI·현대로템 합계 9월 말: 70.8 </title>
+<text x="0" y="70" font-size="13" fill="var(--muted)">9월 말</text>
+<rect x="60" y="58" width="233.8" height="18" rx="4" fill="var(--accent)"/>
+<text x="301.8" y="72" font-size="14" font-weight="700" fill="var(--ink)">70.8</text>
+</g>
+</svg>
+</figure>

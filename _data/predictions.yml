@@ -67,9 +67,9 @@
   prob: 55
   deadline: 2026-11-30
   criteria: "엔비디아 공식 실적 보도자료의 다음 분기 매출 전망 중간값 ÷ 이번 분기 매출"
-  status: open
-  result: ""
-  resolved_in:
+  status: hit
+  result: "11월 17일 발표: 3분기 매출 1,158억 달러, 4분기 전망 1,300억 달러(±3%). 중간값이 약 12.3% 높음. 단 4분기는 한 주가 더 많은 분기라고 회사가 밝힘. 기한 전이지만 결과가 확정돼 채점. 출처: 엔비디아 보도자료, StockTitan"
+  resolved_in: 5
 - id: 8
   issue: 2
   made: 2026-11-01
@@ -197,6 +197,56 @@
   prob: 25
   deadline: 2028-01-31
   criteria: "클락슨리서치 2027년 연간 집계를 인용한 국내 주요 언론 보도 (CGT 기준)"
+  status: open
+  result: ""
+  resolved_in:
+- id: 21
+  issue: 5
+  made: 2026-11-22
+  claim: "한국은행이 11월 26일 기준금리를 0.25%p 올린다 (3.00% → 3.25%)"
+  prob: 70
+  deadline: 2026-11-26
+  criteria: "한국은행 통화정책방향 결정문"
+  status: open
+  result: ""
+  resolved_in:
+- id: 22
+  issue: 5
+  made: 2026-11-22
+  claim: "엔비디아 또는 미국 SEC가 12월 20일까지 SEC 조사 사실을 공식 확인한다"
+  prob: 35
+  deadline: 2026-12-20
+  criteria: "엔비디아 공시(8-K·10-Q 등)나 공식 발표, 또는 SEC 공식 발표. 익명 소식통 보도는 해당 안 됨"
+  status: open
+  result: ""
+  resolved_in:
+- id: 23
+  issue: 5
+  made: 2026-11-22
+  claim: "코스피가 올해 마지막 거래일 종가 기준 5,000 이상이다 (11월 20일 4,869.96)"
+  prob: 40
+  deadline: 2026-12-31
+  criteria: "한국거래소 2026년 마지막 거래일 코스피 종가"
+  status: open
+  result: ""
+  resolved_in:
+- id: 24
+  issue: 5
+  made: 2026-11-22
+  claim: "루마니아 K2 전차 도입 계약(본계약)이 12월 31일까지 체결된다"
+  prob: 30
+  deadline: 2026-12-31
+  criteria: "현대로템 공시 또는 루마니아·한국 정부 발표. 우선협상대상자 선정만으로는 해당 안 됨"
+  status: open
+  result: ""
+  resolved_in:
+- id: 25
+  issue: 5
+  made: 2026-11-22
+  claim: "2027년 12월 31일까지 미 육군이 155mm 포탄 월 10만 발 생산 목표를 달성했다고 공식 확인된다"
+  prob: 25
+  deadline: 2027-12-31
+  criteria: "미 육군·국방부 공식 발표 또는 GAO 보고서"
   status: open
   result: ""
   resolved_in:
