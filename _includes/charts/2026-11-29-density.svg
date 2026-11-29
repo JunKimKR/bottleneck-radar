@@ -1,0 +1,25 @@
+<figure class="chart">
+<figcaption>로봇 밀도: 제조업 노동자 1만 명당 로봇 (대, IFR 11월 발표)</figcaption>
+<svg viewBox="0 0 400 208" width="100%" role="img" aria-label="한국 1,066대, 싱가포르 873대, 독일 469대, 중국 193대" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>한국 1,066 대</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">한국 · 세계 1위</text>
+<rect x="0" y="27" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="41" font-size="14" font-weight="700" fill="var(--ink)">1,066대</text>
+</g>
+<g><title>싱가포르 873 대</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">싱가포르</text>
+<rect x="0" y="77" width="270.3" height="18" rx="4" fill="var(--accent)"/>
+<text x="278.3" y="91" font-size="14" font-weight="700" fill="var(--ink)">873대</text>
+</g>
+<g><title>독일 469 대</title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">독일</text>
+<rect x="0" y="127" width="145.2" height="18" rx="4" fill="var(--accent)"/>
+<text x="153.2" y="141" font-size="14" font-weight="700" fill="var(--ink)">469대</text>
+</g>
+<g><title>중국 193 대</title>
+<text x="0" y="169" font-size="14" font-weight="600" fill="var(--ink)">중국 · 19위</text>
+<rect x="0" y="177" width="59.7" height="18" rx="4" fill="var(--accent)"/>
+<text x="67.7" y="191" font-size="14" font-weight="700" fill="var(--ink)">193대</text>
+</g>
+</svg>
+</figure>

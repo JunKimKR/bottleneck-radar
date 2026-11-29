@@ -1,0 +1,20 @@
+<figure class="chart">
+<figcaption>2025년 새로 설치된 산업용 로봇 (천 대, IFR)</figcaption>
+<svg viewBox="0 0 400 158" width="100%" role="img" aria-label="세계 600천 대, 중국 354천 대, 한국 30천 대" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>세계 600 천 대</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">세계 · 60만 대 이상</text>
+<rect x="0" y="27" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="41" font-size="14" font-weight="700" fill="var(--ink)">600천 대</text>
+</g>
+<g><title>중국 354 천 대</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">중국 · 세계의 59%</text>
+<rect x="0" y="77" width="194.7" height="18" rx="4" fill="var(--accent)"/>
+<text x="202.7" y="91" font-size="14" font-weight="700" fill="var(--ink)">354천 대</text>
+</g>
+<g><title>한국 30 천 대</title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">한국 · 1년 전보다 1% 감소</text>
+<rect x="0" y="127" width="16.5" height="18" rx="4" fill="var(--accent)"/>
+<text x="24.5" y="141" font-size="14" font-weight="700" fill="var(--ink)">30천 대</text>
+</g>
+</svg>
+</figure>

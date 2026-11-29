@@ -1,0 +1,20 @@
+<figure class="chart">
+<figcaption>2025년 휴머노이드 로봇 출하 (대, 업계 자료)</figcaption>
+<svg viewBox="0 0 400 158" width="100%" role="img" aria-label="유니트리 (중국) 5,500대, 피규어 (미국) 150대, 어질리티 (미국) 150대" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>유니트리 (중국) 5,500 대</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">유니트리 (중국) · 5,500대 이상</text>
+<rect x="0" y="27" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="41" font-size="14" font-weight="700" fill="var(--ink)">5,500대</text>
+</g>
+<g><title>피규어 (미국) 150 대</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">피규어 (미국) · 약 150대</text>
+<rect x="0" y="77" width="9.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="17.0" y="91" font-size="14" font-weight="700" fill="var(--ink)">150대</text>
+</g>
+<g><title>어질리티 (미국) 150 대</title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">어질리티 (미국) · 약 150대</text>
+<rect x="0" y="127" width="9.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="17.0" y="141" font-size="14" font-weight="700" fill="var(--ink)">150대</text>
+</g>
+</svg>
+</figure>

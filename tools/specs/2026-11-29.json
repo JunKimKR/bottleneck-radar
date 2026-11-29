@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-29",
+  "charts": [
+    {"name": "thermo", "type": "heat", "title": "병목 온도계: 어디가 얼마나 막혀 있나 (1 여유 ~ 5 심각, 편집자 판단)",
+     "cols": ["지금", "1년 뒤", "5년 뒤"],
+     "rows": [
+       {"label": "원유·LNG 운송", "values": [5, 3, 2]},
+       {"label": "HBM 메모리", "values": [5, 5, 4]},
+       {"label": "범용 D램 (PC·폰)", "values": [4, 4, 2]},
+       {"label": "AI칩 패키징", "values": [5, 4, 2]},
+       {"label": "전력 기기", "values": [5, 5, 4]},
+       {"label": "조선 (도크·숙련 인력)", "values": [4, 4, 4]},
+       {"label": "탄약 화약·추진제", "values": [4, 4, 3]},
+       {"label": "희토류 자석", "values": [4, 4, 3]},
+       {"label": "구리", "values": [3, 3, 4]},
+       {"label": "로봇 감속기", "values": [3, 3, 4]}
+     ]},
+    {"name": "exports", "type": "compare", "title": "11월 1~20일 수출: 1년 전 vs 올해 (억 달러, 관세청)",
+     "items": [
+       {"label": "전체 수출", "before": 384, "after": 774, "before_label": "2025년", "after_label": "2026년"},
+       {"label": "반도체 수출", "before": 98, "after": 385, "before_label": "2025년", "after_label": "2026년"}
+     ]},
+    {"name": "installs", "type": "hbars", "title": "2025년 새로 설치된 산업용 로봇 (천 대, IFR)", "unit": "천 대",
+     "items": [
+       {"label": "세계", "value": 600, "note": "60만 대 이상"},
+       {"label": "중국", "value": 354, "note": "세계의 59%"},
+       {"label": "한국", "value": 30, "note": "1년 전보다 1% 감소"}
+     ]},
+    {"name": "density", "type": "hbars", "title": "로봇 밀도: 제조업 노동자 1만 명당 로봇 (대, IFR 11월 발표)", "unit": "대",
+     "items": [
+       {"label": "한국", "value": 1066, "note": "세계 1위"},
+       {"label": "싱가포르", "value": 873},
+       {"label": "독일", "value": 469},
+       {"label": "중국", "value": 193, "note": "19위"}
+     ]},
+    {"name": "humanoid", "type": "hbars", "title": "2025년 휴머노이드 로봇 출하 (대, 업계 자료)", "unit": "대",
+     "items": [
+       {"label": "유니트리 (중국)", "value": 5500, "note": "5,500대 이상"},
+       {"label": "피규어 (미국)", "value": 150, "note": "약 150대"},
+       {"label": "어질리티 (미국)", "value": 150, "note": "약 150대"}
+     ]}
+  ]
+}

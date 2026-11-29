@@ -1,0 +1,27 @@
+<figure class="chart">
+<figcaption>11월 1~20일 수출: 1년 전 vs 올해 (억 달러, 관세청)</figcaption>
+<svg viewBox="0 0 400 188" width="100%" role="img" aria-label="전체 수출: 384 → 774; 반도체 수출: 98 → 385" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<text x="0" y="16" font-size="14" font-weight="700" fill="var(--ink)">전체 수출</text>
+<g><title>전체 수출 2025년: 384 </title>
+<text x="0" y="40" font-size="13" fill="var(--muted)">2025년</text>
+<rect x="60" y="28" width="121.1" height="18" rx="4" fill="var(--muted)"/>
+<text x="189.1" y="42" font-size="14" font-weight="700" fill="var(--ink)">384</text>
+</g>
+<g><title>전체 수출 2026년: 774 </title>
+<text x="0" y="70" font-size="13" fill="var(--muted)">2026년</text>
+<rect x="60" y="58" width="244.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="312.0" y="72" font-size="14" font-weight="700" fill="var(--ink)">774</text>
+</g>
+<text x="0" y="108" font-size="14" font-weight="700" fill="var(--ink)">반도체 수출</text>
+<g><title>반도체 수출 2025년: 98 </title>
+<text x="0" y="132" font-size="13" fill="var(--muted)">2025년</text>
+<rect x="60" y="120" width="62.1" height="18" rx="4" fill="var(--muted)"/>
+<text x="130.1" y="134" font-size="14" font-weight="700" fill="var(--ink)">98</text>
+</g>
+<g><title>반도체 수출 2026년: 385 </title>
+<text x="0" y="162" font-size="13" fill="var(--muted)">2026년</text>
+<rect x="60" y="150" width="244.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="312.0" y="164" font-size="14" font-weight="700" fill="var(--ink)">385</text>
+</g>
+</svg>
+</figure>
