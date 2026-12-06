@@ -1,0 +1,26 @@
+<figure class="chart">
+<figcaption>코스피 롤러코스터: 최근 큰 등락 (하루 등락률)</figcaption>
+<svg viewBox="0 0 400 174" width="100%" role="img" aria-label="11/25 -6.16%, 11/27 +4.34%, 11/30 +6.21%, 12/4 -5.01%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="170" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>11/25 -6.16%</title>
+<text x="0" y="31.0" font-size="15" font-weight="600" fill="var(--ink)">11/25</text>
+<rect x="166.6" y="16.0" width="79.4" height="20" rx="4" fill="var(--down)"/>
+<text x="158.6" y="31.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-6.16%</text>
+</g>
+<g><title>11/27 +4.34%</title>
+<text x="0" y="71.0" font-size="15" font-weight="600" fill="var(--ink)">11/27</text>
+<rect x="246.0" y="56.0" width="55.9" height="20" rx="4" fill="var(--up)"/>
+<text x="309.9" y="71.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+4.34%</text>
+</g>
+<g><title>11/30 +6.21%</title>
+<text x="0" y="111.0" font-size="15" font-weight="600" fill="var(--ink)">11/30</text>
+<rect x="246.0" y="96.0" width="80.0" height="20" rx="4" fill="var(--up)"/>
+<text x="334.0" y="111.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+6.21%</text>
+</g>
+<g><title>12/4 -5.01%</title>
+<text x="0" y="151.0" font-size="15" font-weight="600" fill="var(--ink)">12/4</text>
+<rect x="181.5" y="136.0" width="64.5" height="20" rx="4" fill="var(--down)"/>
+<text x="173.5" y="151.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-5.01%</text>
+</g>
+</svg>
+</figure>

@@ -1,0 +1,25 @@
+<figure class="chart">
+<figcaption>비만약 두 회사의 생산 투자 (억 달러, 보도 기준)</figcaption>
+<svg viewBox="0 0 400 208" width="100%" role="img" aria-label="릴리: 2023년 이후 제조 투자 230억 달러, 노보: 카탈란트 공장 3곳 인수 110억 달러, 노보: 클레이턴 충전 공장 41억 달러, 릴리: 리하이밸리 공장 35억 달러" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>릴리: 2023년 이후 제조 투자 230 억 달러</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">릴리: 2023년 이후 제조 투자 · 230억 이상</text>
+<rect x="0" y="27" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="41" font-size="14" font-weight="700" fill="var(--ink)">230억 달러</text>
+</g>
+<g><title>노보: 카탈란트 공장 3곳 인수 110 억 달러</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">노보: 카탈란트 공장 3곳 인수</text>
+<rect x="0" y="77" width="157.8" height="18" rx="4" fill="var(--accent)"/>
+<text x="165.8" y="91" font-size="14" font-weight="700" fill="var(--ink)">110억 달러</text>
+</g>
+<g><title>노보: 클레이턴 충전 공장 41 억 달러</title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">노보: 클레이턴 충전 공장</text>
+<rect x="0" y="127" width="58.8" height="18" rx="4" fill="var(--accent)"/>
+<text x="66.8" y="141" font-size="14" font-weight="700" fill="var(--ink)">41억 달러</text>
+</g>
+<g><title>릴리: 리하이밸리 공장 35 억 달러</title>
+<text x="0" y="169" font-size="14" font-weight="600" fill="var(--ink)">릴리: 리하이밸리 공장</text>
+<rect x="0" y="177" width="50.2" height="18" rx="4" fill="var(--accent)"/>
+<text x="58.2" y="191" font-size="14" font-weight="700" fill="var(--ink)">35억 달러</text>
+</g>
+</svg>
+</figure>

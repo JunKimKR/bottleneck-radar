@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "charts": [
+    {"name": "thermo", "type": "heat", "title": "병목 온도계: 어디가 얼마나 막혀 있나 (1 여유 ~ 5 심각, 편집자 판단)",
+     "cols": ["지금", "1년 뒤", "5년 뒤"],
+     "rows": [
+       {"label": "원유·LNG 운송", "values": [5, 3, 2]},
+       {"label": "HBM 메모리", "values": [5, 5, 4]},
+       {"label": "범용 D램 (PC·폰)", "values": [4, 4, 2]},
+       {"label": "AI칩 패키징", "values": [5, 4, 2]},
+       {"label": "전력 기기", "values": [5, 5, 4]},
+       {"label": "조선 (도크·숙련 인력)", "values": [4, 4, 4]},
+       {"label": "탄약 화약·추진제", "values": [4, 4, 3]},
+       {"label": "희토류 자석", "values": [4, 4, 3]},
+       {"label": "주사제 무균 충전", "values": [3, 3, 2]},
+       {"label": "로봇 감속기", "values": [3, 3, 4]}
+     ]},
+    {"name": "kospi", "type": "bars", "title": "코스피 롤러코스터: 최근 큰 등락 (하루 등락률)", "unit": "%",
+     "items": [
+       {"label": "11/25", "value": -6.16},
+       {"label": "11/27", "value": 4.34},
+       {"label": "11/30", "value": 6.21},
+       {"label": "12/4", "value": -5.01}
+     ]},
+    {"name": "invest", "type": "hbars", "title": "비만약 두 회사의 생산 투자 (억 달러, 보도 기준)", "unit": "억 달러",
+     "items": [
+       {"label": "릴리: 2023년 이후 제조 투자", "value": 230, "note": "230억 이상"},
+       {"label": "노보: 카탈란트 공장 3곳 인수", "value": 110},
+       {"label": "노보: 클레이턴 충전 공장", "value": 41},
+       {"label": "릴리: 리하이밸리 공장", "value": 35}
+     ]},
+    {"name": "tariff", "type": "hbars", "title": "미국 특허 의약품 관세 (232조, %)", "unit": "%",
+     "items": [
+       {"label": "기본 세율", "value": 100, "note": "9월 29일부터 전면"},
+       {"label": "한국·EU·일본 상한", "value": 15},
+       {"label": "영국 (초기)", "value": 10},
+       {"label": "복제약·바이오시밀러", "value": 0, "note": "당분간 제외"}
+     ]}
+  ]
+}

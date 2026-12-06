@@ -1,0 +1,25 @@
+<figure class="chart">
+<figcaption>미국 특허 의약품 관세 (232조, %)</figcaption>
+<svg viewBox="0 0 400 208" width="100%" role="img" aria-label="기본 세율 100%, 한국·EU·일본 상한 15%, 영국 (초기) 10%, 복제약·바이오시밀러 0%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>기본 세율 100 %</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">기본 세율 · 9월 29일부터 전면</text>
+<rect x="0" y="27" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="41" font-size="14" font-weight="700" fill="var(--ink)">100%</text>
+</g>
+<g><title>한국·EU·일본 상한 15 %</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">한국·EU·일본 상한</text>
+<rect x="0" y="77" width="49.5" height="18" rx="4" fill="var(--accent)"/>
+<text x="57.5" y="91" font-size="14" font-weight="700" fill="var(--ink)">15%</text>
+</g>
+<g><title>영국 (초기) 10 %</title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">영국 (초기)</text>
+<rect x="0" y="127" width="33.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="41.0" y="141" font-size="14" font-weight="700" fill="var(--ink)">10%</text>
+</g>
+<g><title>복제약·바이오시밀러 0 %</title>
+<text x="0" y="169" font-size="14" font-weight="600" fill="var(--ink)">복제약·바이오시밀러 · 당분간 제외</text>
+<rect x="0" y="177" width="3.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="11.0" y="191" font-size="14" font-weight="700" fill="var(--ink)">0%</text>
+</g>
+</svg>
+</figure>

@@ -77,9 +77,9 @@
   prob: 20
   deadline: 2026-11-30
   criteria: "11월 30일 브렌트유 근월물 종가 (Investing.com 등 2곳 이상)"
-  status: open
-  result: ""
-  resolved_in:
+  status: hit
+  result: "11월 30일 브렌트유 1월물 종가 95.66달러. 11월 한 달 18% 넘게 하락. 출처: CNBC, 야후파이낸스"
+  resolved_in: 7
 - id: 9
   issue: 2
   made: 2026-11-01
@@ -117,9 +117,9 @@
   prob: 35
   deadline: 2026-11-30
   criteria: "한국거래소 11월 30일 코스피 종가 ≥ 5,383.80 (11월 6일 종가 5,059.69 + 하락폭 324.11)"
-  status: open
-  result: ""
-  resolved_in:
+  status: miss
+  result: "11월 30일 코스피 종가 5,221.17(+6.21%)로 기준(5,383.80)에 못 미침. 11월 한 달 −8.89%. 출처: 네이트 뉴스, 한국면세뉴스"
+  resolved_in: 7
 - id: 13
   issue: 3
   made: 2026-11-08
@@ -127,9 +127,9 @@
   prob: 25
   deadline: 2026-11-30
   criteria: "미국 정부와 이란 정부 양쪽의 공식 발표 또는 서명 보도(주요 언론 2곳 이상). '협상 진전'은 해당 안 됨"
-  status: open
-  result: ""
-  resolved_in:
+  status: miss
+  result: "11월 30일까지 합의 발표 없음. 이란이 '48시간 안 재개방' 조건부 제안을 냈을 뿐이고 교전은 계속됨. 출처: UN 일정 정리, Jerusalem Post"
+  resolved_in: 7
 - id: 14
   issue: 3
   made: 2026-11-08
@@ -267,9 +267,9 @@
   prob: 40
   deadline: 2026-12-05
   criteria: "미국 노동통계국(BLS) 11월 고용보고서 1차 발표치"
-  status: open
-  result: ""
-  resolved_in:
+  status: miss
+  result: "11월 비농업 일자리 6천 개 감소(예상 약 8만~9만 개 증가), 실업률 4.0%. 출처: 미국 노동통계국, Morningstar"
+  resolved_in: 7
 - id: 28
   issue: 6
   made: 2026-11-29
@@ -277,9 +277,9 @@
   prob: 70
   deadline: 2026-12-03
   criteria: "산업통상부 11월 수출입동향 발표(통관 기준)"
-  status: open
-  result: ""
-  resolved_in:
+  status: hit
+  result: "12월 1일 발표: 11월 수출 1,216.4억 달러, 1년 전보다 100.2% 증가. 반도체 629.8억 달러(+264.9%). 출처: 산업통상부, 아시아경제"
+  resolved_in: 7
 - id: 29
   issue: 6
   made: 2026-11-29
@@ -297,6 +297,56 @@
   prob: 25
   deadline: 2028-12-31
   criteria: "현대차그룹·보스턴다이내믹스 공식 발표 또는 공시"
+  status: open
+  result: ""
+  resolved_in:
+- id: 31
+  issue: 7
+  made: 2026-12-06
+  claim: "미국 OMB가 12월 18일까지 BIOSECURE 법의 '우려 바이오 기업' 첫 명단을 발표한다"
+  prob: 55
+  deadline: 2026-12-18
+  criteria: "OMB 공식 발표 또는 미 관보 게재(미국 동부 시간 12월 18일까지)"
+  status: open
+  result: ""
+  resolved_in:
+- id: 32
+  issue: 7
+  made: 2026-12-06
+  claim: "미국 연방정부가 12월 11일 예산 만료 뒤 셧다운(일부 포함)에 들어간다"
+  prob: 30
+  deadline: 2026-12-14
+  criteria: "12월 12일 0시(미국 동부) 이후 예산 공백으로 연방 기관 업무가 중단됐다는 주요 언론 2곳 이상 보도"
+  status: open
+  result: ""
+  resolved_in:
+- id: 33
+  issue: 7
+  made: 2026-12-06
+  claim: "12월 10일 발표되는 미국 11월 소비자물가(CPI)가 전월 대비 0.3% 이상 오른다"
+  prob: 60
+  deadline: 2026-12-11
+  criteria: "미국 노동통계국 11월 CPI 발표의 헤드라인 전월 대비 상승률(반올림 값)"
+  status: open
+  result: ""
+  resolved_in:
+- id: 34
+  issue: 7
+  made: 2026-12-06
+  claim: "삼성바이오로직스가 12월 31일까지 6공장 착공 또는 투자 결정을 공시한다"
+  prob: 45
+  deadline: 2026-12-31
+  criteria: "삼성바이오로직스 공시(신규 시설투자 등) 또는 회사 공식 발표"
+  status: open
+  result: ""
+  resolved_in:
+- id: 35
+  issue: 7
+  made: 2026-12-06
+  claim: "2027년 12월 31일까지 미국 FDA가 위고비(세마글루타이드) 또는 젭바운드(티르제파타이드)를 의약품 부족 목록에 다시 올린다"
+  prob: 15
+  deadline: 2027-12-31
+  criteria: "FDA Drug Shortages 데이터베이스 등재 또는 이를 다룬 주요 언론 보도"
   status: open
   result: ""
   resolved_in:
