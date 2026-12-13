@@ -1,0 +1,20 @@
+<figure class="chart">
+<figcaption>AI 인프라 빚: 석 달 새 늘어난 가산금리 (bp, 로이터 분석 인용)</figcaption>
+<svg viewBox="0 0 400 158" width="100%" role="img" aria-label="데이터센터 채권 118bp, 오라클 채권 (중간값) 178bp, 코어위브 무담보 채권 557bp" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>데이터센터 채권 118 bp</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">데이터센터 채권</text>
+<rect x="0" y="27" width="69.9" height="18" rx="4" fill="var(--accent)"/>
+<text x="77.9" y="41" font-size="14" font-weight="700" fill="var(--ink)">118bp</text>
+</g>
+<g><title>오라클 채권 (중간값) 178 bp</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">오라클 채권 (중간값)</text>
+<rect x="0" y="77" width="105.5" height="18" rx="4" fill="var(--accent)"/>
+<text x="113.5" y="91" font-size="14" font-weight="700" fill="var(--ink)">178bp</text>
+</g>
+<g><title>코어위브 무담보 채권 557 bp</title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">코어위브 무담보 채권 · 수익률 약 17.5%</text>
+<rect x="0" y="127" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="141" font-size="14" font-weight="700" fill="var(--ink)">557bp</text>
+</g>
+</svg>
+</figure>

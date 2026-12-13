@@ -1,0 +1,26 @@
+<figure class="chart">
+<figcaption>11월 전기차 판매, 1년 전 대비 (벤치마크)</figcaption>
+<svg viewBox="0 0 400 174" width="100%" role="img" aria-label="세계 (226만 대) +11.00%, 유럽 (55만 대) +34.00%, 미국 (약 10.6만 대) +27.00%, 중국 (128만 대) -6.00%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<line x1="246.0" y1="2" x2="246.0" y2="170" stroke="var(--muted)" stroke-width="1.5"/>
+<g><title>세계 (226만 대) +11.00%</title>
+<text x="0" y="31.0" font-size="15" font-weight="600" fill="var(--ink)">세계 (226만 대)</text>
+<rect x="246.0" y="16.0" width="25.9" height="20" rx="4" fill="var(--up)"/>
+<text x="279.9" y="31.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+11.00%</text>
+</g>
+<g><title>유럽 (55만 대) +34.00%</title>
+<text x="0" y="71.0" font-size="15" font-weight="600" fill="var(--ink)">유럽 (55만 대)</text>
+<rect x="246.0" y="56.0" width="80.0" height="20" rx="4" fill="var(--up)"/>
+<text x="334.0" y="71.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+34.00%</text>
+</g>
+<g><title>미국 (약 10.6만 대) +27.00%</title>
+<text x="0" y="111.0" font-size="15" font-weight="600" fill="var(--ink)">미국 (약 10.6만 대)</text>
+<rect x="246.0" y="96.0" width="63.5" height="20" rx="4" fill="var(--up)"/>
+<text x="317.5" y="111.0" font-size="14" font-weight="700" text-anchor="start" fill="var(--ink)">+27.00%</text>
+</g>
+<g><title>중국 (128만 대) -6.00%</title>
+<text x="0" y="151.0" font-size="15" font-weight="600" fill="var(--ink)">중국 (128만 대)</text>
+<rect x="231.9" y="136.0" width="14.1" height="20" rx="4" fill="var(--down)"/>
+<text x="223.9" y="151.0" font-size="14" font-weight="700" text-anchor="end" fill="var(--ink)">-6.00%</text>
+</g>
+</svg>
+</figure>

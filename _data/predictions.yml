@@ -87,9 +87,9 @@
   prob: 70
   deadline: 2026-12-31
   criteria: "연준 12월 공식 성명(FOMC statement)"
-  status: open
-  result: ""
-  resolved_in:
+  status: hit
+  result: "12월 9일 기준금리 0.25%p 인상(4.00~4.25%), 12대 0 만장일치. 기한 전이지만 결과 확정으로 채점. 출처: 연준 공식 성명, CNBC"
+  resolved_in: 8
 - id: 10
   issue: 2
   made: 2026-11-01
@@ -317,9 +317,9 @@
   prob: 30
   deadline: 2026-12-14
   criteria: "12월 12일 0시(미국 동부) 이후 예산 공백으로 연방 기관 업무가 중단됐다는 주요 언론 2곳 이상 보도"
-  status: open
-  result: ""
-  resolved_in:
+  status: miss
+  result: "상원이 마감 몇 시간 전 임시예산안 통과(82대 14), 트럼프 대통령 서명으로 2027년 3월 19일까지 예산 확보. 셧다운 없음. 출처: CBS News, The Hill, Federal News Network"
+  resolved_in: 8
 - id: 33
   issue: 7
   made: 2026-12-06
@@ -327,9 +327,9 @@
   prob: 60
   deadline: 2026-12-11
   criteria: "미국 노동통계국 11월 CPI 발표의 헤드라인 전월 대비 상승률(반올림 값)"
-  status: open
-  result: ""
-  resolved_in:
+  status: miss
+  result: "11월 CPI 전월 대비 −0.1%(휘발유 −8.6%), 근원 +0.2%. 1년 전 대비 3.7%. 출처: Advisor Perspectives, 24/7 Wall St., EY"
+  resolved_in: 8
 - id: 34
   issue: 7
   made: 2026-12-06
@@ -347,6 +347,56 @@
   prob: 15
   deadline: 2027-12-31
   criteria: "FDA Drug Shortages 데이터베이스 등재 또는 이를 다룬 주요 언론 보도"
+  status: open
+  result: ""
+  resolved_in:
+- id: 36
+  issue: 8
+  made: 2026-12-13
+  claim: "12월 17~18일 일본은행이 기준금리를 올린다 (현재 1.25%)"
+  prob: 60
+  deadline: 2026-12-19
+  criteria: "일본은행 금융정책결정회의 공식 발표"
+  status: open
+  result: ""
+  resolved_in:
+- id: 37
+  issue: 8
+  made: 2026-12-13
+  claim: "마이크론이 12월 실적 발표에서 다음 분기 매출 전망(중간값)을 이번 분기 실제 매출보다 높게 제시한다"
+  prob: 80
+  deadline: 2026-12-20
+  criteria: "마이크론 공식 실적 보도자료의 다음 분기 매출 전망 중간값과 이번 분기 매출 비교"
+  status: open
+  result: ""
+  resolved_in:
+- id: 38
+  issue: 8
+  made: 2026-12-13
+  claim: "중국 광저우선물거래소(GFEX) 탄산리튬 주력 선물이 12월 31일 종가 기준 톤당 9만 위안 이상이다 (12월 10일 약 8.5만 위안)"
+  prob: 30
+  deadline: 2026-12-31
+  criteria: "GFEX 탄산리튬 주력 계약 12월 31일 종가 (SMM 등 보도)"
+  status: open
+  result: ""
+  resolved_in:
+- id: 39
+  issue: 8
+  made: 2026-12-13
+  claim: "미국 재무부가 2026년 12월 31일까지 배터리 흑연의 해외우려기관(FEOC) 유예를 2027년 이후로 연장한다고 발표한다"
+  prob: 20
+  deadline: 2026-12-31
+  criteria: "미국 재무부·국세청 공식 지침 또는 발표"
+  status: open
+  result: ""
+  resolved_in:
+- id: 40
+  issue: 8
+  made: 2026-12-13
+  claim: "벤치마크 미네랄 인텔리전스 집계 2027년 세계 전기차(EV·PHEV) 판매가 2026년보다 10% 이상 늘어난다"
+  prob: 55
+  deadline: 2028-01-31
+  criteria: "벤치마크(또는 Rho Motion) 2027년 연간 세계 전기차 판매 집계"
   status: open
   result: ""
   resolved_in:
