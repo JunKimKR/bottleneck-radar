@@ -1,0 +1,30 @@
+<figure class="chart">
+<figcaption>비전문취업(E-9) 외국인력 도입 규모 (천 명, 정부 결정)</figcaption>
+<svg viewBox="0 0 400 258" width="100%" role="img" aria-label="2021년 52천 명, 2023년 120천 명, 2024년 165천 명, 2025년 130천 명, 2026년 80천 명" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>2021년 52 천 명</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">2021년</text>
+<rect x="0" y="27" width="104.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="112.0" y="41" font-size="14" font-weight="700" fill="var(--ink)">52천 명</text>
+</g>
+<g><title>2023년 120 천 명</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">2023년</text>
+<rect x="0" y="77" width="240.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="248.0" y="91" font-size="14" font-weight="700" fill="var(--ink)">120천 명</text>
+</g>
+<g><title>2024년 165 천 명</title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">2024년</text>
+<rect x="0" y="127" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="141" font-size="14" font-weight="700" fill="var(--ink)">165천 명</text>
+</g>
+<g><title>2025년 130 천 명</title>
+<text x="0" y="169" font-size="14" font-weight="600" fill="var(--ink)">2025년</text>
+<rect x="0" y="177" width="260.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="268.0" y="191" font-size="14" font-weight="700" fill="var(--ink)">130천 명</text>
+</g>
+<g><title>2026년 80 천 명</title>
+<text x="0" y="219" font-size="14" font-weight="600" fill="var(--ink)">2026년 · 2년 새 반토막</text>
+<rect x="0" y="227" width="160.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="168.0" y="241" font-size="14" font-weight="700" fill="var(--ink)">80천 명</text>
+</g>
+</svg>
+</figure>

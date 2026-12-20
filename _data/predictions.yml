@@ -217,9 +217,9 @@
   prob: 35
   deadline: 2026-12-20
   criteria: "엔비디아 공시(8-K·10-Q 등)나 공식 발표, 또는 SEC 공식 발표. 익명 소식통 보도는 해당 안 됨"
-  status: open
-  result: ""
-  resolved_in:
+  status: hit
+  result: "12월 9일 늦게 낸 3분기 10-Q에서 SEC·법무부·상무부 등이 메가스피드, 수출통제 준수, 황 CEO, 내부통제, 공시 관련 사항을 조사 중이라고 밝힘. SEC 자체 발표는 없음. 출처: 엔비디아 10-Q(SEC), Let's Data Science"
+  resolved_in: 9
 - id: 23
   issue: 5
   made: 2026-11-22
@@ -307,9 +307,9 @@
   prob: 55
   deadline: 2026-12-18
   criteria: "OMB 공식 발표 또는 미 관보 게재(미국 동부 시간 12월 18일까지)"
-  status: open
-  result: ""
-  resolved_in:
+  status: miss
+  result: "12월 20일까지 OMB 명단 발표를 찾지 못함. 12월 6일 기준 미발표 확인, 이후 발표 보도 없음. 출처: Cogent Law, OODAloop. 늦게라도 18일자 발표가 확인되면 다음 호에 정정"
+  resolved_in: 9
 - id: 32
   issue: 7
   made: 2026-12-06
@@ -357,9 +357,9 @@
   prob: 60
   deadline: 2026-12-19
   criteria: "일본은행 금융정책결정회의 공식 발표"
-  status: open
-  result: ""
-  resolved_in:
+  status: hit
+  result: "12월 18일 기준금리 1.25%→1.50% 인상(7대 2). 1995년 이후 최고. 출처: 알자지라, UPI, Babypips"
+  resolved_in: 9
 - id: 37
   issue: 8
   made: 2026-12-13
@@ -367,9 +367,9 @@
   prob: 80
   deadline: 2026-12-20
   criteria: "마이크론 공식 실적 보도자료의 다음 분기 매출 전망 중간값과 이번 분기 매출 비교"
-  status: open
-  result: ""
-  resolved_in:
+  status: hit
+  result: "12월 17일 발표: 1분기 매출 약 636억 달러, 2분기 전망 680억 달러(±15억). 출처: CNBC, Quartz, Chip Dispatch"
+  resolved_in: 9
 - id: 38
   issue: 8
   made: 2026-12-13
@@ -397,6 +397,56 @@
   prob: 55
   deadline: 2028-01-31
   criteria: "벤치마크(또는 Rho Motion) 2027년 연간 세계 전기차 판매 집계"
+  status: open
+  result: ""
+  resolved_in:
+- id: 41
+  issue: 9
+  made: 2026-12-20
+  claim: "정부가 12월 31일까지 2027년 비전문취업(E-9) 외국인력 도입 규모를 2026년(8만 명)보다 많게 확정 발표한다"
+  prob: 40
+  deadline: 2026-12-31
+  criteria: "외국인력정책위원회·고용노동부 공식 발표. 연내 발표가 없으면 빗나감"
+  status: open
+  result: ""
+  resolved_in:
+- id: 42
+  issue: 9
+  made: 2026-12-20
+  claim: "12월 23일 발표되는 미국 11월 근원 PCE 물가가 전월 대비 0.2% 이하다"
+  prob: 65
+  deadline: 2026-12-24
+  criteria: "미국 상무부 경제분석국 11월 개인소득·지출 보고서의 근원 PCE 전월 대비(반올림 값)"
+  status: open
+  result: ""
+  resolved_in:
+- id: 43
+  issue: 9
+  made: 2026-12-20
+  claim: "질병관리청 발표 독감 의사환자 분율이 2026년 52주(12월 20~26일)에 49주(54.1명)보다 높다"
+  prob: 45
+  deadline: 2027-01-05
+  criteria: "질병관리청 인플루엔자 표본감시 52주 의사환자 분율(외래환자 1,000명당)"
+  status: open
+  result: ""
+  resolved_in:
+- id: 44
+  issue: 9
+  made: 2026-12-20
+  claim: "2026년 연간 합계출산율(잠정)이 0.85명 이상으로 발표된다 (2025년 0.80명)"
+  prob: 75
+  deadline: 2027-03-31
+  criteria: "국가데이터처(통계청) 2026년 출생 통계(잠정) 발표"
+  status: open
+  result: ""
+  resolved_in:
+- id: 45
+  issue: 9
+  made: 2026-12-20
+  claim: "2027년 연간 출생아 수(잠정)가 2026년보다 적다 (출생아 반등이 꺾인다)"
+  prob: 35
+  deadline: 2028-03-31
+  criteria: "국가데이터처 2027년 출생 통계(잠정) 발표"
   status: open
   result: ""
   resolved_in:

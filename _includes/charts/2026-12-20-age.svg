@@ -1,0 +1,15 @@
+<figure class="chart">
+<figcaption>인구 구성 (2025년 인구주택총조사, %)</figcaption>
+<svg viewBox="0 0 400 108" width="100%" role="img" aria-label="15~64세 (일할 나이) 69.2%, 65세 이상 20.7%" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>15~64세 (일할 나이) 69.2 %</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">15~64세 (일할 나이) · 처음 70% 아래</text>
+<rect x="0" y="27" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="41" font-size="14" font-weight="700" fill="var(--ink)">69.2%</text>
+</g>
+<g><title>65세 이상 20.7 %</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">65세 이상 · 초고령사회 진입</text>
+<rect x="0" y="77" width="98.7" height="18" rx="4" fill="var(--accent)"/>
+<text x="106.7" y="91" font-size="14" font-weight="700" fill="var(--ink)">20.7%</text>
+</g>
+</svg>
+</figure>
