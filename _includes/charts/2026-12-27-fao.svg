@@ -1,0 +1,16 @@
+<figure class="chart">
+<figcaption>FAO 세계식량가격지수 (2014~16년 = 100)</figcaption>
+<svg viewBox="0 0 400 96" width="100%" role="img" aria-label="11월 지수: 125.2 → 132" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<text x="0" y="16" font-size="14" font-weight="700" fill="var(--ink)">11월 지수</text>
+<g><title>11월 지수 2025년 11월: 125.2 </title>
+<text x="0" y="40" font-size="13" fill="var(--muted)">2025년 11월</text>
+<rect x="60" y="28" width="231.4" height="18" rx="4" fill="var(--muted)"/>
+<text x="299.4" y="42" font-size="14" font-weight="700" fill="var(--ink)">125.2</text>
+</g>
+<g><title>11월 지수 2026년 11월: 132 </title>
+<text x="0" y="70" font-size="13" fill="var(--muted)">2026년 11월</text>
+<rect x="60" y="58" width="244.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="312.0" y="72" font-size="14" font-weight="700" fill="var(--ink)">132</text>
+</g>
+</svg>
+</figure>

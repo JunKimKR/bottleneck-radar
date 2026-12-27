@@ -1,0 +1,16 @@
+<figure class="chart">
+<figcaption>암모니아는 다시 오른다: 미국 탐파 계약가 (톤당 달러)</figcaption>
+<svg viewBox="0 0 400 96" width="100%" role="img" aria-label="탐파 암모니아 계약: 640 → 690" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<text x="0" y="16" font-size="14" font-weight="700" fill="var(--ink)">탐파 암모니아 계약</text>
+<g><title>탐파 암모니아 계약 11월: 640 </title>
+<text x="0" y="40" font-size="13" fill="var(--muted)">11월</text>
+<rect x="60" y="28" width="226.3" height="18" rx="4" fill="var(--muted)"/>
+<text x="294.3" y="42" font-size="14" font-weight="700" fill="var(--ink)">640</text>
+</g>
+<g><title>탐파 암모니아 계약 12월: 690 </title>
+<text x="0" y="70" font-size="13" fill="var(--muted)">12월</text>
+<rect x="60" y="58" width="244.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="312.0" y="72" font-size="14" font-weight="700" fill="var(--ink)">690</text>
+</g>
+</svg>
+</figure>

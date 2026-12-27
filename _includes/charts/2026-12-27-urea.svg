@@ -1,0 +1,20 @@
+<figure class="chart">
+<figcaption>요소 비료 값: 봄 고점과 지금 (톤당 달러)</figcaption>
+<svg viewBox="0 0 400 158" width="100%" role="img" aria-label="2분기 평균 (세계은행) 694달러, 미국 소매 (12월 첫 주) 655달러, 중동 수출가 (12월 중순) 385달러" style="max-width:100%;height:auto;display:block" font-family="inherit">
+<g><title>2분기 평균 (세계은행) 694 달러</title>
+<text x="0" y="19" font-size="14" font-weight="600" fill="var(--ink)">2분기 평균 (세계은행)</text>
+<rect x="0" y="27" width="330.0" height="18" rx="4" fill="var(--accent)"/>
+<text x="338.0" y="41" font-size="14" font-weight="700" fill="var(--ink)">694달러</text>
+</g>
+<g><title>미국 소매 (12월 첫 주) 655 달러</title>
+<text x="0" y="69" font-size="14" font-weight="600" fill="var(--ink)">미국 소매 (12월 첫 주) · 1년 전보다 12% 높음</text>
+<rect x="0" y="77" width="311.5" height="18" rx="4" fill="var(--accent)"/>
+<text x="319.5" y="91" font-size="14" font-weight="700" fill="var(--ink)">655달러</text>
+</g>
+<g><title>중동 수출가 (12월 중순) 385 달러</title>
+<text x="0" y="119" font-size="14" font-weight="600" fill="var(--ink)">중동 수출가 (12월 중순) · 375~395</text>
+<rect x="0" y="127" width="183.1" height="18" rx="4" fill="var(--accent)"/>
+<text x="191.1" y="141" font-size="14" font-weight="700" fill="var(--ink)">385달러</text>
+</g>
+</svg>
+</figure>

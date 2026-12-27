@@ -308,7 +308,7 @@
   deadline: 2026-12-18
   criteria: "OMB 공식 발표 또는 미 관보 게재(미국 동부 시간 12월 18일까지)"
   status: miss
-  result: "12월 20일까지 OMB 명단 발표를 찾지 못함. 12월 6일 기준 미발표 확인, 이후 발표 보도 없음. 출처: Cogent Law, OODAloop. 늦게라도 18일자 발표가 확인되면 다음 호에 정정"
+  result: "12월 20일까지 OMB 명단 발표를 찾지 못함. 12월 6일 기준 미발표 확인, 이후 발표 보도 없음. 출처: Cogent Law, OODAloop. 12월 21일 기준으로도 명단이 나오지 않았다는 보도로 재확인(East West Bio Brief)"
   resolved_in: 9
 - id: 32
   issue: 7
@@ -417,9 +417,9 @@
   prob: 65
   deadline: 2026-12-24
   criteria: "미국 상무부 경제분석국 11월 개인소득·지출 보고서의 근원 PCE 전월 대비(반올림 값)"
-  status: open
-  result: ""
-  resolved_in:
+  status: hit
+  result: "12월 23일 발표: 11월 근원 PCE 전월 대비 +0.2%(1년 전 대비 3.4%), 헤드라인 +0.1%. 출처: Babypips, StockAnalysis"
+  resolved_in: 10
 - id: 43
   issue: 9
   made: 2026-12-20
@@ -447,6 +447,56 @@
   prob: 35
   deadline: 2028-03-31
   criteria: "국가데이터처 2027년 출생 통계(잠정) 발표"
+  status: open
+  result: ""
+  resolved_in:
+- id: 46
+  issue: 10
+  made: 2026-12-27
+  claim: "1월 초 FAO가 발표하는 12월 세계식량가격지수가 11월(132.0)보다 낮다"
+  prob: 60
+  deadline: 2027-01-12
+  criteria: "FAO 세계식량가격지수 12월 발표치 vs 11월 발표치(개정치 포함)"
+  status: open
+  result: ""
+  resolved_in:
+- id: 47
+  issue: 10
+  made: 2026-12-27
+  claim: "중국 상무부가 1월 10일 전에 희토류 등 2025년 10월 수출통제 6건의 유예를 다시 연장한다고 공고한다"
+  prob: 80
+  deadline: 2027-01-10
+  criteria: "중국 상무부(MOFCOM) 번호가 붙은 공식 공고. 무역 휴전 연장 발표만으로는 해당 안 됨"
+  status: open
+  result: ""
+  resolved_in:
+- id: 48
+  issue: 10
+  made: 2026-12-27
+  claim: "미국 탐파 암모니아 1월 계약 가격이 12월(톤당 690달러)보다 높게 정해진다"
+  prob: 55
+  deadline: 2027-01-15
+  criteria: "야라·모자이크 탐파 암모니아 1월 계약 가격 보도(업계 매체)"
+  status: open
+  result: ""
+  resolved_in:
+- id: 49
+  issue: 10
+  made: 2026-12-27
+  claim: "1월 8일 발표되는 미국 12월 비농업 일자리(1차)가 증가(0 초과)로 나온다"
+  prob: 60
+  deadline: 2027-01-09
+  criteria: "미국 노동통계국 12월 고용보고서 1차 발표치"
+  status: open
+  result: ""
+  resolved_in:
+- id: 50
+  issue: 10
+  made: 2026-12-27
+  claim: "2027년 연간 FAO 세계식량가격지수 평균이 2026년 평균보다 높다"
+  prob: 55
+  deadline: 2028-01-31
+  criteria: "FAO가 발표하는 2027년 연평균 식량가격지수와 2026년 연평균 비교"
   status: open
   result: ""
   resolved_in:
